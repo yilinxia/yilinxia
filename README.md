@@ -2,7 +2,7 @@
 
 I am a final-year Ph.D. candidate advised by Dr. Bertram Ludäscher and Dr. Matthew Turk at the University of Illinois Urbana-Champaign.
 
-My work addresses fundamental challenges in querying, reasoning over, and explaining graph-structured knowledge. I utilize  Neuro-Symbolic Approaches that combine symbolic logic with large language models, enabling scalable analytics, hybrid retrieval, and explainable multi-agent interaction. 
+I work at the intersection of AI and data systems. My research explores how AI can transform data processing and how data systems can support emerging agentic workloads. Across these problems, I use declarative approaches to make complex computations easier to express, optimize, and inspect.
 
 I receive support in part from the GitHub Secure Open Source Fund, Google Academic Research Grants, the Gemini Academic Program, and NumFOCUS Small Development Grants.
 
